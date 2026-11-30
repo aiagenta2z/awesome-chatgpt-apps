@@ -23,6 +23,7 @@ This Repo is A Collection of ChatGPT Apps Developed and Distributed, which is al
 [Monito - Money Transfer Comparison](https://www.monito.com): (pascal-monito/monito) Compare dozens of international money transfer providers to find the cheapest option to send money abroad.  
 [Murder In the Valley!](murder-in-the-valley.alpic.live/mcp): (alpic-ai/murder-in-the-valley) Interrogate chatGPT as it impersonates the different suspect in a murder case.  [MCP SERVER](murder-in-the-valley.alpic.live/mcp)   
 [PDF Generator](https://www.strivemath.com/pdf): (Strive_Math/pdf-generator) Instantly converts LaTeX into beautifully rendered PDFs  
+[Sitewalk - Technical SEO Audit & Monitoring in ChatGPT](https://sitewalkseo.com/): (adityaarsharma/sitewalk) Runs a technical SEO audit on your site inside ChatGPT, ranks the problems with plain fixes, and emails you when monitoring finds a new serious problem.  
 [Sophtron](https://github.com/sophtron/ucw-app): (nanjuan/sophtron) Connect to your financial or utility account directly in ChatGPT and bring in siloed financial data for personalized financial advice.  
 [Study Buddy](study-buddy.alpic.live): (rodriguespn/study-buddy) Your personal language tutor that creates custom flashcards for learning Spanish, French, German, Italian, and Portuguese  [MCP SERVER](study-buddy.alpic.live)   
 [Texas Duel](-): (zhongxinuk/texas-duel) A ChatGPT-native poker app for real-time play, settlement, and post-hand analysis.  
