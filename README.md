@@ -14,6 +14,7 @@ This Repo is A Collection of ChatGPT Apps Developed and Distributed, which is al
 [Arcade](https://arcade-xmcp.alpic.live/): (0xkoller/arcade) Play DOS games like Doom or Digger in ChatGPT  [MCP SERVER](arcade-xmcp.alpic.live)   
 [AskMyMoney](https://vimeo.com/1137459427?share=copy&fl=sv&fe=ci): (bmc/askmymoney) A ChatGPT-native personal finance assistant that connects to your bank via Plaid and lets you manage your money using pure natural language.  
 [AutoAgent](-): (dustin-wilson/autoagent) A ChatGPT-powered automotive agent that searches real dealership inventory, compares vehicles, and automates lead workflows using MCP + Apps SDK.  
+[deed.page](https://chatgpt.com/plugins/plugin_asdk_app_6aff4caf33848191bacf3cc8ab5d660e): (deed-page/deed-page) Publish a website straight from ChatGPT to a permanent public link, with no setup. Connecting is optional and only keeps ownership. [MCP SERVER](https://deed.page/mcp/chatgpt)   
 [Enzo Reader](-): (uncredited/enzo-reader) Brings your existing RSS and similar type feed subscriptions into ChatGPT. Read, triage or chat with the model about the specifics.  
 [Findexar](-): (nicholas-dickey/findexar) Saas-In-A-Bottle for ChatGPT Apps and Agents  
 [Heron Health](-): (lakshya-bakshi/heron-health) Patient Triage for low aquity Dermatology and other medical specialty care  
