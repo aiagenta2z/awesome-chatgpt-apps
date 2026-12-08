@@ -1,0 +1,16 @@
+{
+    "user_id": "deed-page",
+    "name": "deed.page",
+    "description": "Publish a website straight from ChatGPT and get a permanent public link, with no setup. Connecting is optional and only keeps ownership.",
+    "content": "The deed.page plugin for ChatGPT publishes a static website from a ChatGPT chat to a permanent HTTPS address. Install the plugin, ask ChatGPT to build a page and publish it, and the reply leads with the live link. No signup, no emailed code, no claim link. Connect is optional and only keeps ownership. 20 tools: publish, update, versions, custom domains, analytics. Free plan: 25 sites of 25 MB each. Operated by Avatar 8 LLC.",
+    "website": "https://deed.page/chatgpt",
+    "field": "CHATGPT APP",
+    "subfield": "Website Publishing",
+    "content_tag_list": "website,hosting,publish,static-site,mcp",
+    "github": "https://github.com/f-o-x11/deed-page-skill",
+    "thumbnail_picture": "https://deed.page/icon.png",
+    "upload_image_files": "-",
+    "api": "https://deed.page/mcp/chatgpt",
+    "sdk": "ChatGPT",
+    "package": "Hosted MCP server (streamable HTTP)"
+}
