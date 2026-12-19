@@ -28,6 +28,7 @@ This Repo is A Collection of ChatGPT Apps Developed and Distributed, which is al
 [Texas Duel](-): (zhongxinuk/texas-duel) A ChatGPT-native poker app for real-time play, settlement, and post-hand analysis.  
 [Time’s Up](-): (frederic-barthelet/times-up) Draw a card, give clues, make ChatGPT guess your word  
 [Ultimate Broker Route (UBR)](https://www.dropbox.com/scl/fi/yuonp762qmt4mhtk9q3ql/UBR-2.5weeks.html?rlkey=m4ka0vh5uh4kf5qusmy8eh6sl&e=1&st=3lafupsl&dl=0): (dtorourke01/ultimate-broker-route) A mobile-first lead routing app that tracks door-to-door activity, route metrics, and follow-ups like a game scoreboard.  
+[Zebracat](https://chatgpt.com/plugins/plugin_asdk_app_6b0861a8721c8191b8894f489ac1f6a7): (zebracatai/zebracat) AI video generator for creating, automating and publishing short-form video and UGC ads from prompts, scripts, images, URLs or audio, available via web app, plugins, MCP and API. [Website](https://www.zebracat.ai)  
 
 
 ### Contributing Guidelines
