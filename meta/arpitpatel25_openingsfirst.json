@@ -1,0 +1,16 @@
+{
+    "user_id": "arpitpatel25",
+    "name": "OpeningsFirst",
+    "description": "Job search agent for ChatGPT and Claude: new jobs from company career pages the day they are posted",
+    "content": "OpeningsFirst reads 150,000+ company career pages in the US and India every day. In ChatGPT it finds new jobs that fit you, tailors your résumé to one using only true facts, finds who to email and shows where the address came from, and tracks applications and follow-ups. Nothing is sent or submitted without your yes. Approved app in the ChatGPT app directory; also a Claude connector.",
+    "website": "https://openingsfirst.com/ai",
+    "field": "CHATGPT APP",
+    "subfield": "Job Search",
+    "content_tag_list": "job search,careers,resume,jobs,mcp",
+    "github": "https://github.com/arpitpatel25/openingsfirst-mcp",
+    "thumbnail_picture": "https://openingsfirst.com/static/brand/badge-180.png",
+    "upload_image_files": "",
+    "api": "https://openingsfirst.com/mcp",
+    "sdk": "ChatGPT",
+    "package": "remote MCP (OAuth)"
+}
