@@ -1,0 +1,14 @@
+{
+    "user_id": "Boosad96",
+    "name": "Bongoponji",
+    "description": "Bengali panjika calendar ChatGPT app: tithi, nakshatra, sunrise/sunset and daily almanac answers.",
+    "content": "Bongoponji is an approved and published ChatGPT plugin backed by a live remote MCP server with five read-only tools. It answers Bengali calendar questions (tithi, nakshatra, yoga, karana, sunrise and sunset) for a given date and place. No authentication required.",
+    "website": "https://bongoponji.com",
+    "field": "CHATGPT APP",
+    "subfield": "Calendar (second level category)",
+    "content_tag_list": "calendar,bengali,panjika,mcp",
+    "github": "https://github.com/Boosad96/bongoponji-mcp",
+    "api": "https://bongoponji.com/mcp",
+    "sdk": "ChatGPT",
+    "package": "remote MCP"
+}
