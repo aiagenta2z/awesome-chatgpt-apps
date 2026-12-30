@@ -14,6 +14,7 @@ This Repo is A Collection of ChatGPT Apps Developed and Distributed, which is al
 [Arcade](https://arcade-xmcp.alpic.live/): (0xkoller/arcade) Play DOS games like Doom or Digger in ChatGPT  [MCP SERVER](arcade-xmcp.alpic.live)   
 [AskMyMoney](https://vimeo.com/1137459427?share=copy&fl=sv&fe=ci): (bmc/askmymoney) A ChatGPT-native personal finance assistant that connects to your bank via Plaid and lets you manage your money using pure natural language.  
 [AutoAgent](-): (dustin-wilson/autoagent) A ChatGPT-powered automotive agent that searches real dealership inventory, compares vehicles, and automates lead workflows using MCP + Apps SDK.  
+[Bongoponji](https://bongoponji.com): (Boosad96/bongoponji) Bengali panjika calendar in ChatGPT — tithi, nakshatra, sunrise/sunset and daily almanac answers from a live remote MCP server. [MCP SERVER](https://bongoponji.com/mcp)
 [Enzo Reader](-): (uncredited/enzo-reader) Brings your existing RSS and similar type feed subscriptions into ChatGPT. Read, triage or chat with the model about the specifics.  
 [Findexar](-): (nicholas-dickey/findexar) Saas-In-A-Bottle for ChatGPT Apps and Agents  
 [Heron Health](-): (lakshya-bakshi/heron-health) Patient Triage for low aquity Dermatology and other medical specialty care  
